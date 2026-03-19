@@ -42,4 +42,4 @@ pkill -f biome_notify
 - no auto-start on reboot
 
 ## credits
-biome data + webhook format from [Parham's Linux Biome Macro](https://github.com/maxstellar/maxstellar-Biome-Macro)
+biome data + webhook format from [Parham's Linux Biome Macro](https://github.com/Parham125/Parhams-Linux-Biome-Macro)
