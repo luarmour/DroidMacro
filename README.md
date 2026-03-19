@@ -20,7 +20,7 @@ pip install requests
 drop `biome_notify.py` to `/sdcard/` and edit the config at the top:
 ```python
 WEBHOOK_URL = "your webhook here"
-PS_LINK     = "private server link (optional)"
+PS_LINK     = "private server link"
 ```
 
 GLITCHED, DREAMSPACE and CYBERSPACE ping @everyone by default. change `PING_BIOMES` if you want different ones.
